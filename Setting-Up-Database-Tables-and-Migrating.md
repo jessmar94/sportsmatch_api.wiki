@@ -8,11 +8,10 @@ export TEST_DATABASE_URL="postgres://localhost/sportsmatch_api_test_db"
 ```
 Run commands 
 ```
-$ pipenv install
 $ pipenv shell
+$ pipenv install
 ```
 ```
 $ python manage.py db upgrade
-
 $ python manage_test.py db upgrade
 ```
