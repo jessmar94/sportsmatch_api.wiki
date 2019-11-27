@@ -34,6 +34,7 @@ $ touch src/config.py
 
 Add setup to config.py with database configurations:
 ```python
+#src/config.py
 import os
 
 class Test(object):
@@ -106,6 +107,7 @@ def create_app(env_name):
 ```
 Add setup for running app in command line to (run.py):
 ```python
+#run.py
 import os
 
 from src.app import create_app
@@ -119,6 +121,7 @@ if __name__ == '__main__':
 
 Add database setup to model __init__.py (models/__init__.py):
 ```python
+#src/models/__init__.py
 from flask_sqlalchemy import SQLAlchemy
 from flask_bcrypt import Bcrypt
 
@@ -276,7 +279,7 @@ if __name__ == '__main__':
   manager.run()
 ```
 Add the following to the manage_test.py. As above but for the testing database.
-```
+```python
 #manage_test.py
 import os
 from flask_script import Manager
@@ -307,7 +310,7 @@ Create database migrations, this command will search for changes that are requir
 $ python manage.py db migrate
 ```
 
-Run the database migrations, this will apply the migrations to both databases:
+Run the database migrations, run both to apply the migrations to both databases:
 ```
 $ python manage.py db upgrade
 $ python manage_test.py db upgrade
