@@ -20,7 +20,7 @@ export JWT_SECRET_KEY=fredperry
 export TEST_DATABASE_URL="postgres://localhost/sportsmatch_api_test_db"
 ```
 
-Database migrations:
+Run database migrations:
 ```
 $ python manage.py db upgrade
 $ python manage_test.py db upgrade
