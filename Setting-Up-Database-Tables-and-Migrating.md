@@ -1,23 +1,30 @@
-Install pipenv:
-```
-$ brew install pipenv
-$ cd path/to/directory
-$ pipenv --three
-```
-
 Enter virtual environment:
 ```
 $ pipenv shell
-$ pipenv install
 ```
 
-Create a .env file in the home directory and add the following:
+Added dependencies:
+```
+$ pipenv install flask-sqlalchemy flask-migrate flask-script sqlalchemy-utils python-dotenv marshmallow psycopg2-binary
+``` 
+
+Setup the .env file in the home directory and add the following:
 ```
 export FLASK_ENV=development
 export FLASK_ENV_TEST=test
 export DATABASE_URL="postgres://localhost/sportsmatch_api_db"
-export JWT_SECRET_KEY=fredperry
 export TEST_DATABASE_URL="postgres://localhost/sportsmatch_api_test_db"
+```
+
+Setup folder structure for models:
+```
+$ mkdir models
+```
+
+Create __init__ and PlayerModel model files:
+```
+$ touch models/PlayerModel.py
+$ touch models/__init__.py
 ```
 
 Run database migrations:
