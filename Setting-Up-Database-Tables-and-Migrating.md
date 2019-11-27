@@ -26,4 +26,7 @@ $ python manage.py db upgrade
 $ python manage_test.py db upgrade
 ```
 
-
+Run the app:
+```
+$ python run.py
+```
